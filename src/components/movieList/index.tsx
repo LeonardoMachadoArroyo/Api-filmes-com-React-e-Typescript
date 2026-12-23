@@ -16,7 +16,7 @@ export default function MovieList() {
             method: "GET",
             url: "https://api.themoviedb.org/3/discover/movie",
             params: {
-                api_key: "8461ab031740489c45ebf9e5071c2eeb",
+                api_key: process.env.NEXT_PUBLIC_TMDB_API_KEY,
                 language: "pt-BR",
                 sort_by: "popularity.desc",
             }
