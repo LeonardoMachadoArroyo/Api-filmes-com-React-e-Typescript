@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+:root {
+  --ink: #f7f5ef;
+  --muted: #a6a69f;
+  --paper: #0b0c0d;
+  --surface: #151719;
+  --line: rgba(255, 255, 255, 0.09);
+  --accent: #f4c84a;
+}
+
+html {
+  background: var(--paper);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 82% 8%, rgba(244, 200, 74, 0.07), transparent 24rem),
+    linear-gradient(180deg, #0d0f10 0%, #090a0b 100%);
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  color: #17130a;
+  background: var(--accent);
+}
